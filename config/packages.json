@@ -1,0 +1,26 @@
+{
+  "packageRoot": "\\\\deploy-srv\\Packages",
+  "packages": [
+    {
+      "name": "7-Zip",
+      "file": "7zip\\7z2409-x64.msi",
+      "version": "24.09",
+      "arguments": "",
+      "detection": { "displayName": "7-Zip*" }
+    },
+    {
+      "name": "Notepad++",
+      "file": "notepadpp\\npp.8.7.Installer.x64.exe",
+      "version": "8.7",
+      "arguments": "/S",
+      "detection": { "displayName": "Notepad++*" }
+    },
+    {
+      "name": "VLC media player",
+      "file": "vlc\\vlc-3.0.21-win64.msi",
+      "version": "3.0.21",
+      "arguments": "",
+      "detection": { "displayName": "VLC media player*" }
+    }
+  ]
+}

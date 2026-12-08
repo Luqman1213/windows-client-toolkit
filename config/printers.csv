@@ -1,0 +1,6 @@
+Location;PrinterName;Type;Server;Address;Driver;Default
+Hauptstandort-Haus-A;FollowMe-Secure;FollowMe;print-srv01;;;Yes
+Hauptstandort-Haus-A;Etiketten-Station-A1;Direct;;10.20.30.41;ZDesigner ZD421-203dpi ZPL;No
+Hauptstandort-Haus-B;FollowMe-Secure;FollowMe;print-srv01;;;Yes
+Aussenstelle-1;FollowMe-Secure;FollowMe;print-srv02;;;Yes
+Aussenstelle-1;Empfang-MFP;Direct;;10.40.10.25;HP Universal Printing PCL 6;No
