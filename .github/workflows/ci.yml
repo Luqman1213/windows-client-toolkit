@@ -18,7 +18,7 @@ jobs:
       - name: Lint (PSScriptAnalyzer)
         shell: powershell
         run: |
-          $issues = Invoke-ScriptAnalyzer -Path src, scripts -Recurse -Severity Error, Warning
+          $issues = foreach ($p in 'src', 'scripts') { Invoke-ScriptAnalyzer -Path $p -Recurse -Severity Error, Warning }
           $issues | Format-Table -AutoSize
           if ($issues | Where-Object Severity -eq 'Error') { throw 'PSScriptAnalyzer errors found' }
       - name: Tests on Windows PowerShell 5.1
